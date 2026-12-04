@@ -1,0 +1,10 @@
+{
+  "name": "open-work/worker",
+  "version": "v17",
+  "description": "Freedom to earn: scan books page by page with your phone camera, get paid in sats for every accepted page, and level up from Novice to Luminary.",
+  "title": "Open Work",
+  "permissions": [
+    "camera",
+    "geolocation"
+  ]
+}
